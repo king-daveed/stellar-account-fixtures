@@ -1,6 +1,6 @@
 # ROADMAP: Stellar account fixtures
 
-Last updated: 2026-12-16 19:06Z (pin capture and manifest boundary behaviours)
+Last updated: 2026-12-16 23:30Z (touch)
 
 A corpus of public Stellar account reads, their provenance, and the validator that keeps
 the provenance honest. Nothing here is a claim about whether an account is well
